@@ -207,3 +207,10 @@ Joined in the huddle for 100 Devs
 
 ### R1D15 (4/8/26)
 Started section 25 (Intermediate - Errors, Exceptions and JSON Data)
+
+
+
+### RESET of 100 days
+
+### R1D1 (12/7/26)
+Completed Lesson 1 of 100 Devs
