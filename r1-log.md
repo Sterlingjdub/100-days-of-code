@@ -214,3 +214,12 @@ Started section 25 (Intermediate - Errors, Exceptions and JSON Data)
 
 ### R1D1 (12/7/26)
 Completed Lesson 1 of 100 Devs
+
+### R1D2 (12/10/26)
+Completed Lesson 2 of 100 Devs
+
+### R1D3 (12/14/26)
+Completed Lesson 3 of 100 Devs
+
+### R1D4 (12/18/26)
+Completed Lesson 4 of 100 Devs
